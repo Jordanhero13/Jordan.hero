@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JORDAN BANZA</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#080808;
+ color:white;
+}
+header{
+ background:#151515;
+ padding:22px;
+ text-align:center;
+ border-bottom:2px solid gold;
+}
+h1,h2{color:gold}
+.hero{text-align:center;padding:45px 15px}
+button{
+ background:gold;
+ color:black;
+ border:0;
+ padding:14px 22px;
+ border-radius:7px;
+ font-weight:bold;
+}
+.card{
+ background:#181818;
+ border:1px solid #b89b35;
+ border-radius:12px;
+ padding:22px;
+ margin:15px;
+ text-align:center;
+}
+section{text-align:center;padding:15px}
+footer{
+ text-align:center;
+ padding:25px;
+ color:gray;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>JORDAN BANZA</h1>
+<p>VOTRE PARTENAIRE DIGITAL</p>
+</header>
+
+<div class="hero">
+<h2>Bienvenue chez JORDAN BANZA</h2>
+<p>Développez votre présence sur les réseaux sociaux.</p>
+<a href="https://wa.me/243845950809">
+<button>CONTACTER LE SUPPORT</button>
+</a>
+</div>
+
+<section>
+<h2>NOS SERVICES</h2>
+
+<div class="card">
+<h3>Facebook</h3>
+<p>Gestion de pages et création de contenus.</p>
+</div>
+
+<div class="card">
+<h3>Instagram</h3>
+<p>Création de publications professionnelles.</p>
+</div>
+
+<div class="card">
+<h3>TikTok</h3>
+<p>Accompagnement et stratégie de contenu.</p>
+</div>
+
+<div class="card">
+<h3>YouTube</h3>
+<p>Création et accompagnement de chaînes.</p>
+</div>
+
+<div class="card">
+<h3>Création graphique</h3>
+<p>Logos, affiches et visuels professionnels.</p>
+</div>
+</section>
+
+<footer>
+<p>JORDAN BANZA © 2026</p>
+<p>Kinshasa - RDC</p>
+<p>WhatsApp : 0845950809</p>
+</footer>
+
+</body>
+</html>
